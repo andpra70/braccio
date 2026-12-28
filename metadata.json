@@ -1,0 +1,6 @@
+{
+  "name": "BrachioGraph Studio",
+  "description": "Importa immagini con drag and drop, genera percorsi per plotter a braccio articolato BrachioGraph, simulali in 3D in tempo reale ed esporta codice G-code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
